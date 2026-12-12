@@ -1,5 +1,5 @@
 {
-  "name": "tm-panel-miniapp",
+  "name": "tm-panel-unified",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
